@@ -357,8 +357,8 @@ export const CSS = `
 .play{position:absolute;top:8px;left:8px;width:24px;height:24px;filter:drop-shadow(0 1px 2px #0008)}
 .cap{position:absolute;inset:auto 0 0;padding:24px 10px 8px;color:#fff;font-size:12px;background:linear-gradient(transparent,#000b);opacity:0;transition:opacity .2s}
 .ct{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.cnt{display:flex;gap:12px;font-weight:600;margin-bottom:4px}
-.cnt span{display:inline-flex;align-items:center;gap:4px}
+.cnt{display:flex;flex-wrap:wrap;gap:2px 12px;font-weight:600;margin-bottom:4px}
+.cnt span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
 .cnt svg{width:14px;height:14px}
 .track>.more{display:none}
 .tw{position:relative}

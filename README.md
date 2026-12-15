@@ -2,18 +2,45 @@
 
 Embeddable **social media feed**, **reviews** and **chat button** widgets for any website. Show your latest Instagram, TikTok, YouTube, LinkedIn, Facebook, Pinterest, Threads and Bluesky posts, or Google, Facebook and app store reviews, with one script tag.
 
-![Grid widget](demo/screenshots/grid.jpg)
+![Social feed widget on a café website](screenshots/feed.jpg)
 
 - Grid, masonry, slider, carousel, editorial, polaroid and pop layouts; light, dark or auto theme
 - Shadow DOM, so your site's CSS can't break it (and it can't break yours)
 - About 21 KB gzipped, no dependencies, lazy images with `srcset`
 - Iframe mode for site builders that strip scripts, with auto-resize
-- Floating WhatsApp / Instagram / Messenger chat button
+- Floating WhatsApp / Instagram / Messenger / Telegram chat button
 - Localized, accessible, works in SPAs (`MutationObserver` + `window.APAI.mount()`)
 
 **Create a widget for free at [autoposter.ai/widgets](https://autoposter.ai/widgets)**. Connect your accounts, pick a layout, paste the snippet. Auto Poster AI keeps the feed JSON fresh on its CDN, so the widget never calls the social networks' APIs from your visitors' browsers.
 
 Also available as WordPress plugins and Shopify apps: see [autoposter.ai/widgets](https://autoposter.ai/widgets).
+
+## Screenshots
+
+**Social feed** with like, comment and view counts, in a site's own colors:
+
+![Social feed with cards and counts](screenshots/feed-cards.jpg)
+
+**Post popup** with the full caption, video play and a link to the original post:
+
+![Post popup](screenshots/popup.jpg)
+
+**Reviews** from Google and Facebook with the combined rating and a "Review us" button:
+
+![Reviews widget](screenshots/reviews.jpg)
+
+**Chat button** that opens WhatsApp, Instagram, Messenger or Telegram:
+
+![Chat button on desktop](screenshots/chat.jpg)
+
+**On phones**, the feed and the chat button:
+
+<p>
+  <img src="screenshots/feed-mobile.jpg" alt="Social feed on a phone" width="300">
+  <img src="screenshots/chat-mobile.jpg" alt="Chat button on a phone" width="300">
+</p>
+
+<sub>Sites, brands and reviews are made up. Photos: Unsplash (Unsplash License).</sub>
 
 ---
 

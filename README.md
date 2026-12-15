@@ -1,0 +1,74 @@
+# Auto Poster AI widgets
+
+Embeddable **social media feed**, **reviews** and **chat button** widgets for any website. Show your latest Instagram, TikTok, YouTube, LinkedIn, Facebook, Pinterest, Threads and Bluesky posts, or Google, Facebook and app store reviews, with one script tag.
+
+![Grid widget](demo/screenshots/grid.jpg)
+
+- Grid, masonry, slider, carousel, editorial, polaroid and pop layouts; light, dark or auto theme
+- Shadow DOM, so your site's CSS can't break it (and it can't break yours)
+- About 21 KB gzipped, no dependencies, lazy images with `srcset`
+- Iframe mode for site builders that strip scripts, with auto-resize
+- Floating WhatsApp / Instagram / Messenger chat button
+- Localized, accessible, works in SPAs (`MutationObserver` + `window.APAI.mount()`)
+
+**Create a widget for free at [autoposter.ai/widgets](https://autoposter.ai/widgets)**. Connect your accounts, pick a layout, paste the snippet. Auto Poster AI keeps the feed JSON fresh on its CDN, so the widget never calls the social networks' APIs from your visitors' browsers.
+
+Also available as WordPress plugins and Shopify apps: see [autoposter.ai/widgets](https://autoposter.ai/widgets).
+
+---
+
+## How it works
+
+Renders a widget from its JSON (`https://cdn.autoposter.ai/w/{widgetId}.json`, shape in the spec's "Widget JSON example").
+No runtime dependencies; `npm install` pulls `esbuild` for the build.
+
+```bash
+npm run build # dist/ + gzip size check (fails over 30 KB)
+npm test # node:test, no browser needed
+npm run demo # http://localhost:4600 with fixture JSON
+```
+
+## Files
+
+| Source | Built to | Served at |
+|---|---|---|
+| `src/embed.js` | `dist/embed.js` | `https://cdn.autoposter.ai/widgets/v1/embed.js` |
+| `src/resize.js` | `dist/resize.js` | `https://cdn.autoposter.ai/widgets/v1/resize.js` |
+| `assets/logo.png` | `dist/logo.png` | `https://cdn.autoposter.ai/widgets/v1/logo.png` (badge logo; embed.js loads it next to itself) |
+| `src/iframe.js` | `dist/iframe.mjs` | import `renderPage(json)` server-side for `https://embed.autoposter.ai/{widgetId}` |
+| `src/render.js` | (bundled) | pure HTML-string renderer shared by both |
+
+## Install
+
+```html
+<div data-apai-widget="wgt_8Kx2Lm"></div>
+<script src="https://cdn.autoposter.ai/widgets/v1/embed.js" async></script>
+<!-- floating chat button, no div needed -->
+<script src="https://cdn.autoposter.ai/widgets/v1/embed.js" data-apai-floating="wgt_C7hQ1z" async></script>
+```
+
+`<div class="apai-widget" data-widget-id="…">` (the spec's older snippet) also mounts.
+Divs added later mount through a `MutationObserver`; `window.APAI.mount(el)` and `window.APAI.refresh()` exist for SPAs.
+`data-apai-cdn` / `data-apai-api` on the script tag point at another host (the demo, staging).
+
+## JSON fields beyond the spec example
+
+All optional; embed.js works without them.
+
+- `posts[].srcset`: `"https://…-320.webp 320w, https://…-640.webp 640w"`. Without it only `media` is used.
+- `type: "chat"` with `chat: { channels: [{ platform: "whatsapp" | "instagram" | "messenger", url, label? }], title?, position?: "right" | "left" }`.
+
+## Events
+
+`navigator.sendBeacon(POST https://api.autoposter.ai/v1/w/{id}/events)` with a `text/plain` JSON body (no CORS preflight):
+`{ event: "view" | "post_click" | "badge_click" | "chat_open", domain, platform?, url?, sample? }`.
+Views are sampled in the browser at 10% and carry `sample: 0.1`. Inside the iframe, `domain` is the embedding page's host from `document.referrer`.
+
+## Badge
+
+Shown only when the JSON has `badge: true` (the server sets it from the plan). Link is `badgeUrl` (http/https only, otherwise a default
+`/widgets/{preset}` URL with UTM tags), `target="_blank" rel="nofollow noopener"`, bottom-right under the posts, text in the widget's language.
+
+## License
+
+MIT

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auto Poster AI widgets — local demo</title>
+<style>
+  /* Deliberately hostile site CSS: Shadow DOM must keep the widgets intact. */
+  img { border: 4px solid red !important; filter: grayscale(1); }
+  a { color: red; font-size: 30px; }
+  * { letter-spacing: .02em; }
+  body { margin: 0; font: 15px/1.5 Georgia, serif; background: #fafaf9; color: #1c1917; }
+  main { max-width: 980px; margin: 0 auto; padding: 24px; }
+  section { margin: 0 0 48px; padding: 16px; background: #fff; border-radius: 12px; }
+  section.dark { background: #0a0a0a; color: #eee; }
+  h2 { margin: 0 0 12px; font-size: 18px; }
+  iframe { width: 100%; border: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Auto Poster AI widgets</h1>
+  <section id="grid"><h2>Grid (4 × 2, theme auto)</h2><div data-apai-widget="wgt_demo_grid"></div></section>
+  <section id="slider"><h2>Slider (4 per view, light)</h2><div data-apai-widget="wgt_demo_slider"></div></section>
+  <section id="carousel"><h2>Carousel (Instagram preset)</h2><div data-apai-widget="wgt_demo_carousel"></div></section>
+  <section id="masonry" class="dark"><h2>Masonry (dark, Japanese badge)</h2><div data-apai-widget="wgt_demo_masonry"></div></section>
+  <section id="reviews"><h2>Reviews: Google, Facebook, App Store, Google Play (masonry, 3 per page)</h2><div data-apai-widget="wgt_demo_reviews"></div></section>
+  <section id="reviews-one"><h2>Reviews: one source (Google)</h2><div data-apai-widget="wgt_demo_reviews_one"></div></section>
+  <section id="polaroid"><h2>Style: Polaroid (grid)</h2><div data-apai-widget="wgt_demo_polaroid"></div></section>
+  <section id="editorial"><h2>Style: Editorial (grid)</h2><div data-apai-widget="wgt_demo_editorial"></div></section>
+  <section id="pop"><h2>Style: Pop (slider)</h2><div data-apai-widget="wgt_demo_pop"></div></section>
+  <section id="reviews-polaroid"><h2>Reviews: Polaroid</h2><div data-apai-widget="wgt_demo_reviews_polaroid"></div></section>
+  <section id="reviews-editorial"><h2>Reviews: Editorial</h2><div data-apai-widget="wgt_demo_reviews_editorial"></div></section>
+  <section id="reviews-pop"><h2>Reviews: Pop</h2><div data-apai-widget="wgt_demo_reviews_pop"></div></section>
+  <section id="nobadge"><h2>Paid plan (badge: false)</h2><div data-apai-widget="wgt_demo_nobadge"></div></section>
+  <section id="iframe"><h2>Iframe fallback with resize.js</h2><iframe src="/embed/wgt_demo_grid" loading="lazy" title="Auto Poster AI widget"></iframe></section>
+  <section id="late"><h2>Added later (MutationObserver)</h2></section>
+</main>
+<script>
+  setTimeout(function () {
+    var d = document.createElement("div");
+    d.setAttribute("data-apai-widget", "wgt_demo_slider");
+    document.getElementById("late").appendChild(d);
+  }, 800);
+</script>
+<script src="/widgets/v1/resize.js" async></script>
+<script src="/widgets/v1/embed.js" data-apai-cdn="/" data-apai-api="/" data-apai-floating="wgt_demo_chat" async></script>
+</body>
+</html>

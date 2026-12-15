@@ -1,0 +1,158 @@
+{
+  "id": "wgt_demo_nobadge",
+  "type": "feed",
+  "preset": "social-feed",
+  "layout": {
+    "kind": "grid",
+    "columns": 3,
+    "rows": 1,
+    "gap": 6
+  },
+  "theme": "auto",
+  "language": "en",
+  "badge": false,
+  "badgeUrl": "https://autoposter.ai/widgets/social-feed?utm_source=widget&utm_medium=badge&ref=wgt_demo_nobadge",
+  "updatedAt": "2026-12-03T02:00:00Z",
+  "posts": [
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/demo101",
+      "media": "{{origin}}/media/p1-640.webp",
+      "srcset": "{{origin}}/media/p1-320.webp 320w, {{origin}}/media/p1-640.webp 640w",
+      "type": "image",
+      "caption": "New week, new drops ✨ Swipe to see what's coming to the shop.",
+      "postedAt": "2026-12-02T12:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@autoposterai/video/102",
+      "media": "{{origin}}/media/p2-640.webp",
+      "srcset": "{{origin}}/media/p2-320.webp 320w, {{origin}}/media/p2-640.webp 640w",
+      "type": "video",
+      "caption": "Behind the scenes of our latest shoot 🎬",
+      "postedAt": "2026-12-02T00:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/shorts/demo103",
+      "media": "{{origin}}/media/p3-640.webp",
+      "srcset": "{{origin}}/media/p3-320.webp 320w, {{origin}}/media/p3-640.webp 640w",
+      "type": "video",
+      "caption": "3 tips to plan a month of content in one afternoon",
+      "postedAt": "2026-12-01T12:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "facebook",
+      "url": "https://www.facebook.com/autoposterai/posts/104",
+      "media": "{{origin}}/media/p4-640.webp",
+      "srcset": "{{origin}}/media/p4-320.webp 320w, {{origin}}/media/p4-640.webp 640w",
+      "type": "image",
+      "caption": "We just hit 10k followers — thank you all! 🙌",
+      "postedAt": "2026-12-01T00:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:105",
+      "media": "{{origin}}/media/p5-640.webp",
+      "srcset": "{{origin}}/media/p5-320.webp 320w, {{origin}}/media/p5-640.webp 640w",
+      "type": "image",
+      "caption": "Hiring: we're looking for a part-time community manager.",
+      "postedAt": "2026-11-30T12:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "pinterest",
+      "url": "https://www.pinterest.com/pin/106",
+      "media": "{{origin}}/media/p6-640.webp",
+      "srcset": "{{origin}}/media/p6-320.webp 320w, {{origin}}/media/p6-640.webp 640w",
+      "type": "image",
+      "caption": "Mood board for the spring collection 🌸",
+      "postedAt": "2026-11-30T00:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "threads",
+      "url": "https://www.threads.net/@autoposterai/post/demo107",
+      "media": "{{origin}}/media/p7-640.webp",
+      "srcset": "{{origin}}/media/p7-320.webp 320w, {{origin}}/media/p7-640.webp 640w",
+      "type": "image",
+      "caption": "Quick poll: morning or evening posts?",
+      "postedAt": "2026-11-29T12:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/autoposter.ai/post/demo108",
+      "media": "{{origin}}/media/p8-640.webp",
+      "srcset": "{{origin}}/media/p8-320.webp 320w, {{origin}}/media/p8-640.webp 640w",
+      "type": "image",
+      "caption": "Small business tip: reuse your best posts across platforms.",
+      "postedAt": "2026-11-29T00:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "mastodon",
+      "url": "https://mastodon.social/@autoposterai/109",
+      "media": "{{origin}}/media/p9-640.webp",
+      "srcset": "{{origin}}/media/p9-320.webp 320w, {{origin}}/media/p9-640.webp 640w",
+      "type": "image",
+      "caption": "Our studio playlist for focused Fridays 🎧",
+      "postedAt": "2026-11-28T12:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "google_business",
+      "url": "https://maps.google.com/?cid=110",
+      "media": "{{origin}}/media/p10-640.webp",
+      "srcset": "{{origin}}/media/p10-320.webp 320w, {{origin}}/media/p10-640.webp 640w",
+      "type": "image",
+      "caption": "Open on Sunday 10:00–16:00. See you there!",
+      "postedAt": "2026-11-28T00:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "wordpress",
+      "url": "https://blog.example.com/?p=111",
+      "media": "{{origin}}/media/p11-640.webp",
+      "srcset": "{{origin}}/media/p11-320.webp 320w, {{origin}}/media/p11-640.webp 640w",
+      "type": "image",
+      "caption": "Blog: how we doubled engagement without paid ads",
+      "postedAt": "2026-11-27T12:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "twitter",
+      "url": "https://x.com/autoposterai/status/112",
+      "media": "{{origin}}/media/p12-640.webp",
+      "srcset": "{{origin}}/media/p12-320.webp 320w, {{origin}}/media/p12-640.webp 640w",
+      "type": "image",
+      "caption": "Shipping is free this weekend. Use code WEEKEND.",
+      "postedAt": "2026-11-27T00:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "telegram",
+      "url": "https://t.me/autoposterai/113",
+      "media": "{{origin}}/media/p13-640.webp",
+      "srcset": "{{origin}}/media/p13-320.webp 320w, {{origin}}/media/p13-640.webp 640w",
+      "type": "image",
+      "caption": "Join our channel for early access to drops",
+      "postedAt": "2026-11-26T12:00:00Z",
+      "products": []
+    },
+    {
+      "platform": "discord",
+      "url": "https://discord.com/channels/demo/114",
+      "media": "{{origin}}/media/p14-640.webp",
+      "srcset": "{{origin}}/media/p14-320.webp 320w, {{origin}}/media/p14-640.webp 640w",
+      "type": "image",
+      "caption": "Community call tonight at 19:00 CET",
+      "postedAt": "2026-11-26T00:00:00Z",
+      "products": []
+    }
+  ]
+}

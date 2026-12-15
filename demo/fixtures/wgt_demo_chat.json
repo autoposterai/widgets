@@ -1,0 +1,28 @@
+{
+  "id": "wgt_demo_chat",
+  "type": "chat",
+  "preset": "whatsapp-chat",
+  "theme": "auto",
+  "language": "en",
+  "badge": true,
+  "badgeUrl": "https://autoposter.ai/widgets/whatsapp-chat?utm_source=widget&utm_medium=badge&ref=wgt_demo_chat",
+  "updatedAt": "2026-12-03T02:00:00Z",
+  "posts": [],
+  "chat": {
+    "position": "right",
+    "channels": [
+      {
+        "platform": "whatsapp",
+        "url": "https://wa.me/15555550123"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://ig.me/m/autoposterai"
+      },
+      {
+        "platform": "messenger",
+        "url": "https://m.me/autoposterai"
+      }
+    ]
+  }
+}

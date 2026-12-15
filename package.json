@@ -1,0 +1,24 @@
+{
+  "name": "@autoposter/widgets",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Embeddable social media feed, reviews and chat-button widgets (Instagram, TikTok, YouTube, Google reviews and more). Shadow DOM, ~21 KB gzipped, no dependencies.",
+  "exports": {
+    ".": "./src/render.js",
+    "./iframe": "./dist/iframe.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test \"test/*.test.js\"",
+    "demo": "node build.mjs && node demo/serve.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://autoposter.ai/widgets",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/autoposterai/widgets.git"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.9"
+  }
+}
